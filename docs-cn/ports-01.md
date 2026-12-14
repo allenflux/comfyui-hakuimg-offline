@@ -1,4 +1,4 @@
-# ComfyUI-HakuImg · 接线图册
+# HakuImg · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `BlendImage`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["BlendImage"]
-    A["images_count · INT<br/>alpha_1 · FLOAT<br/>mask_blur_1 · FLOAT<br/>mask_strength_1 · FLOAT<br/>另有 17 项"] -->|必填| N
-    B["bg_color · INT<br/>image_1 · IMAGE<br/>mask_1 · MASK<br/>image_2 · IMAGE<br/>另有 7 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![BlendImage · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +65,7 @@ flowchart LR
 
 工作流标识 `Blur`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["Blur"]
-    A["image · IMAGE<br/>blur · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Blur · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -97,15 +79,7 @@ flowchart LR
 
 工作流标识 `Chromatic`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["Chromatic"]
-    A["image · IMAGE<br/>strength · FLOAT<br/>blur · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Chromatic · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -120,15 +94,7 @@ flowchart LR
 
 工作流标识 `Color`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["Color"]
-    A["image · IMAGE<br/>temperature · INT<br/>hue · INT<br/>brightness · INT<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -152,15 +118,7 @@ flowchart LR
 
 工作流标识 `Curve`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["Curve"]
-    A["image · IMAGE<br/>all_x_point_1 · INT<br/>all_y_point_1 · INT<br/>all_x_point_2 · INT<br/>另有 21 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Curve · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,15 +155,7 @@ flowchart LR
 
 工作流标识 `CustomExif`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["CustomExif"]
-    A["image · IMAGE<br/>custom_exif · STRING"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CustomExif · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -219,15 +169,7 @@ flowchart LR
 
 工作流标识 `Flip`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["Flip"]
-    A["image · IMAGE<br/>axis · COMBO"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Flip · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -241,15 +183,7 @@ flowchart LR
 
 工作流标识 `Glow`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["Glow"]
-    A["image · IMAGE<br/>glow_mode · COMBO<br/>blur · INT<br/>strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Glow · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -265,15 +199,7 @@ flowchart LR
 
 工作流标识 `InOutPaint`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["InOutPaint"]
-    A["image · IMAGE<br/>width · INT<br/>height · INT<br/>align_top · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![InOutPaint · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -292,15 +218,7 @@ flowchart LR
 
 工作流标识 `LenDistortion`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["LenDistortion"]
-    A["image · IMAGE<br/>lens_distortion_k1 · FLOAT<br/>lens_distortion_k2 · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LenDistortion · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

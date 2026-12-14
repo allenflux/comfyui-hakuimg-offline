@@ -1,4 +1,4 @@
-# ComfyUI-HakuImg · 接线图册
+# HakuImg · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)
 
@@ -19,15 +19,7 @@
 
 工作流标识 `LicykStyle`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["LicykStyle"]
-    A["image · IMAGE<br/>seed · INT<br/>noise_strength · FLOAT<br/>noise_r · INT<br/>另有 14 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LicykStyle · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -57,15 +49,7 @@ flowchart LR
 
 工作流标识 `OutlineExpansion`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["OutlineExpansion"]
-    A["img · IMAGE<br/>pixel_size · INT<br/>thickness · INT<br/>device · COMBO"] -->|必填| N
-    N -->|输出| Z["oe_image · IMAGE<br/>oe_weight · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![OutlineExpansion · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,15 +66,7 @@ flowchart LR
 
 工作流标识 `Pixelize`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["Pixelize"]
-    A["image · IMAGE<br/>colors · INT<br/>dot_size · INT<br/>outline · INT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Pixelize · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,15 +86,7 @@ flowchart LR
 
 工作流标识 `PixelOE`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["PixelOE"]
-    A["pixel_size · INT<br/>thickness · INT<br/>img · IMAGE<br/>mode · COMBO<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["pixel_image · IMAGE<br/>oe_image · IMAGE<br/>oe_weight · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixelOE · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -142,15 +110,7 @@ flowchart LR
 
 工作流标识 `PreResize`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["PreResize"]
-    A["img · IMAGE<br/>target_pixels · INT<br/>pixel_size · INT<br/>device · COMBO"] -->|必填| N
-    N -->|输出| Z["img · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PreResize · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -166,15 +126,7 @@ flowchart LR
 
 工作流标识 `SaveImageWithCustomExif`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["SaveImageWithCustomExif"]
-    A["images · IMAGE<br/>filename_prefix · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SaveImageWithCustomExif · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,15 +141,7 @@ flowchart LR
 
 工作流标识 `Sketch`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["Sketch"]
-    A["image · IMAGE<br/>kernel_size · INT<br/>sigma · FLOAT<br/>k_sigma · FLOAT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sketch · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,15 +162,7 @@ flowchart LR
 
 工作流标识 `TiltShift`　·　菜单 `image/HakuImg`
 
-```mermaid
-flowchart LR
-    N["TiltShift"]
-    A["image · IMAGE<br/>tilt_shift_focus_ratio · FLOAT<br/>tilt_shift_dof · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TiltShift · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
